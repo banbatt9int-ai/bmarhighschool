@@ -16,6 +16,6 @@ pages_build_output_dir = "dist"
 # Or create via CLI (`npx wrangler kv namespace create SCHOOL_KV`) and uncomment below:
 #
 [[kv_namespaces]]
-binding = "SCHOOL_KV"
-id = "31b858c2da464e2bb4f69d1188514280"
+binding = "KV"
+id = "id"
   
