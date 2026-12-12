@@ -17,5 +17,5 @@ pages_build_output_dir = "dist"
 #
 [[kv_namespaces]]
 binding = "SCHOOL_KV"
-id = "XXXXXXX"
+id = "31b858c2da464e2bb4f69d1188514280"
   
